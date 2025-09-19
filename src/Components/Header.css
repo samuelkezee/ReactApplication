@@ -1,0 +1,7 @@
+.app-header{
+    background-color: blue;
+    padding: 10px;
+}
+.app-header.header-title{
+    color: aquamarine;
+}

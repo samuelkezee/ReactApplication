@@ -1,0 +1,26 @@
+.list-item{
+
+    padding: 2px 5px;
+    margin:2px;
+    border: 1px solid rgb(168, 61, 61);
+    border-radius: 2px
+    ;
+}
+.list-item h4{
+    margin:0;
+    padding:0;
+    color: darkmagenta;
+}
+.list-item.list-descr{
+    margin-bottom:5px;
+    color: gray;
+}
+.list-title{
+    display: flex;
+    justify-content: space-between;
+}
+.list-title label{
+    cursor: pointer;
+    font-size: 12px;
+    color: darkblue;
+}

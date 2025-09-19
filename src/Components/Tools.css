@@ -1,0 +1,9 @@
+.list-tools{
+    padding:2opx;
+    margin-bottom: 50px;
+    background: rgb(rgb(213, 72, 72), rgb(39, 133, 39), rgb(50, 50, 171));
+    border:1px solid #5e3030;
+}
+.list-footer{
+    font: size 14px;
+}
